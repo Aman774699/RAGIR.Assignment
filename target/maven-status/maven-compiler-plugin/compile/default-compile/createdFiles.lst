@@ -1,0 +1,16 @@
+com\ragir\assignment\controller\OrganizerController.class
+com\ragir\assignment\entity\Organization.class
+com\ragir\assignment\AssignmentApplication.class
+com\ragir\assignment\dto\OrganizerDTOs$CreateOrganizerRequest$CreateOrganizerRequestBuilder.class
+com\ragir\assignment\exception\GlobalExceptionHandler.class
+com\ragir\assignment\service\OrganizerService.class
+com\ragir\assignment\dto\OrganizerDTOs.class
+com\ragir\assignment\entity\Organization$OrganizationBuilder.class
+com\ragir\assignment\entity\Organization$Status.class
+com\ragir\assignment\service\OrganizerServiceImpl.class
+com\ragir\assignment\dto\OrganizerDTOs$OrganizerResponse.class
+com\ragir\assignment\dto\OrganizerDTOs$OrganizerSummary$OrganizerSummaryBuilder.class
+com\ragir\assignment\repository\OrganizationRepository.class
+com\ragir\assignment\dto\OrganizerDTOs$CreateOrganizerRequest.class
+com\ragir\assignment\dto\OrganizerDTOs$OrganizerResponse$OrganizerResponseBuilder.class
+com\ragir\assignment\dto\OrganizerDTOs$OrganizerSummary.class

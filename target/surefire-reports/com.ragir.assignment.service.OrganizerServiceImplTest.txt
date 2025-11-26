@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.ragir.assignment.service.OrganizerServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.470 s -- in com.ragir.assignment.service.OrganizerServiceImplTest

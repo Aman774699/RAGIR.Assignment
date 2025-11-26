@@ -1,0 +1,58 @@
+
+1. Create an Organizer
+Endpoint: POST /api/organizers
+Request:
+curl -X POST http: //localhost:8080/api/organizers \
+-H "Content-Type: application/json" \
+-d '{
+    "name": "Tech Corp",
+    "email": "contact@techcorp.com",
+    "phone": "+1234567890",
+    "businessType": "Technology"
+}'
+Response (201 Created): {
+    "id": 1,
+    "organizerCode": "ORG00001",
+    "name": "Tech Corp",
+    "email": "contact@techcorp.com",
+    "phone": "+1234567890",
+    "businessType": "Technology",
+    "status": "ACTIVE",
+    "createdAt": "2023-10-27T10:00:00",
+    "updatedAt": "2023-10-27T10:00:00"
+}
+
+2)Get Organizer by ID
+Endpoint: GET /api/organizers/{id
+}
+
+Request:
+curl -X GET http: //localhost:8080/api/organizers/1
+Response:Response (200 OK): {
+    "id": 1,
+    "organizerCode": "ORG00001",
+    "name": "Tech Corp",
+    ...
+}
+
+
+3) Search Organizers
+Endpoint: GET /api/organizers/search?query=Tech
+
+Request:
+
+curl "http://localhost:8080/api/organizers/search?query=Tech"
+Response (200 OK): {
+    "content": [
+        {
+            "id": 1,
+            "organizerCode": "ORG00001",
+            "name": "Tech Corp"
+        }
+    ],
+    "pageable": { ...
+    },
+    "totalElements": 1,
+    "totalPages": 1,
+    ...
+}
